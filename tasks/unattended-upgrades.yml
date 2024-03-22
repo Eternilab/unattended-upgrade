@@ -1,0 +1,21 @@
+---
+### Installation
+- name: "Be sure unattended-upgrades is at its latest version (APT based)"
+  ansible.builtin.apt:
+    pkg: "{{ unattended_upgrades_apt_packages }}"
+    state: "{{ unattended_upgrades_apt_state }}"
+  become: true
+  when: ansible_pkg_mgr == 'apt'
+  tags:
+    - install
+
+### Configuration
+- name: "Configure unattended-upgrades (if needed)"
+  ansible.builtin.template:
+    src: 50unattended-upgrades.j2
+    dest: /etc/apt/apt.conf.d/50unattended-upgrades
+    mode: '0644'
+  when: ansible_pkg_mgr == 'apt'
+  become: true
+  tags:
+    - conf

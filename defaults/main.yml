@@ -1,0 +1,4 @@
+---
+unattended_upgrades_apt_state: latest
+unattended_upgrades_apt_packages:
+  - unattended-upgrades
