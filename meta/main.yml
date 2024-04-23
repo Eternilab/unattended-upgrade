@@ -1,9 +1,9 @@
 ---
 dependencies:
-  - apt
+  - role: apt
 
 galaxy_info:
-  role_name: unattended-upgrades
+  role_name: unattended_upgrades
   namespace: eternilab
   author: "Sylvain Leroy <sylvain.leroy@eternilab.com>"
   description: Configuration de l'installateur automatique de mise à jour pour Debian
