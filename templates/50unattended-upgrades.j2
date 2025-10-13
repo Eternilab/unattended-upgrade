@@ -91,7 +91,9 @@ Unattended-Upgrade::InstallOnShutdown "false";
 // If empty or unset then no email is sent, make sure that you
 // have a working mail setup on your system. A package that provides
 // 'mailx' must be installed. E.g. "user@example.com"
+{% if email_tech is defined and email_tech %}
 Unattended-Upgrade::Mail "{{ email_tech }}";
+{% endif %}
 
 // Set this value to one of:
 //    "always", "only-on-error" or "on-change"
