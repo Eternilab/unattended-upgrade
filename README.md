@@ -7,6 +7,7 @@ SPDX-License-Identifier: MIT
 ---
 title: unattended-upgrade ansible role
 ---
+
 # Unattended-upgrade
 
 ## Licence
@@ -24,3 +25,9 @@ Ce rôle ne garanti pas la conformité en cas de modification de ces valeurs, bi
 
 Ce rôle installe et configure _unattended_upgrade.
 _Unattended_upgrade_ est un outil pour mettre à jour automatiquement des paquets Debian
+
+
+## Dépendances
+
+Ce rôle nécessite le role apt pour bien fonctionner 
+https://github.com/Eternilab/apt 
