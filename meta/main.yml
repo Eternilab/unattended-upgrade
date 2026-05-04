@@ -6,7 +6,7 @@ galaxy_info:
   role_name: unattended_upgrades
   namespace: eternilab
   author: "Sylvain Leroy <sylvain.leroy@eternilab.com>"
-  description: Configuration de l'installateur automatique de mise à jour pour Debian
+  description: Configuration de l'installateur automatique de mise à jour Debian
   min_ansible_version: "2.14"
   company: "Eternilab"
   license: "MIT"
